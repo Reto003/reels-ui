@@ -1,0 +1,205 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: white;
+  font-family: system-ui, -apple-system;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  scroll-behavior: smooth;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  background-color: #010100;
+  display: flex;
+  justify-content: space-between;
+  padding: 1vmax;
+}
+main .nav {
+  width: 2vmax;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5vmax 0vmax;
+}
+main .nav i {
+  font-size: 1.5vmax;
+}
+main .nav .midnav {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+main .nav .bottomnav {
+  width: 100%;
+  height: 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+main .hero {
+  height: 100vh;
+  width: 35vmax;
+  scroll-snap-type: y mandatory;
+  overflow-y: scroll;
+}
+main .hero::-webkit-scrollbar {
+  display: none;
+}
+main .hero .allreels {
+  height: 100%;
+  width: 100%;
+  border-radius: 7px;
+  position: relative;
+  display: flex;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+main .hero .allreels .reel {
+  height: 100%;
+  width: 32vmax;
+  position: relative;
+}
+main .hero .allreels .reel video {
+  height: 100%;
+  width: 100%;
+  border-radius: 8px;
+  object-fit: contain;
+}
+main .hero .allreels .reel .bottom {
+  height: 8vmax;
+  bottom: 0;
+  width: 100%;
+  position: absolute;
+  z-index: 11;
+  background: linear-gradient(rgba(23, 22, 22, 0), rgba(0, 0, 0, 0.802));
+  display: flex;
+  flex-direction: column;
+}
+main .hero .allreels .reel .bottom .profile {
+  height: 40%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 1vmax;
+  padding: 1.3vmax;
+}
+main .hero .allreels .reel .bottom .profile .pic {
+  height: 2vmax;
+  width: 2vmax;
+  border-radius: 50%;
+  overflow: hidden;
+}
+main .hero .allreels .reel .bottom .profile .pic img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+main .hero .allreels .reel .bottom .profile h5 {
+  font-size: 0.8vmax;
+}
+main .hero .allreels .reel .bottom .profile button {
+  padding: 0.5vmax 1vmax;
+  border-radius: 7px;
+  border: 1px solid grey;
+  background-color: transparent;
+}
+main .hero .allreels .reel .bottom .caption {
+  height: 50%;
+  width: 100%;
+  padding: 1.3vmax;
+}
+main .hero .allreels .likesec {
+  height: 100%;
+  width: 3vmax;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  right: 1vmax;
+  gap: 1.5vmax;
+  text-align: center;
+  padding-bottom: 1vmax;
+}
+main .hero .allreels .likesec .like {
+  height: 3vmax;
+  width: 100%;
+  display: block;
+}
+main .hero .allreels .likesec .like i {
+  display: block;
+}
+main .hero .allreels .likesec .like h4 {
+  font-size: 0.7vmax;
+}
+main .hero .allreels .likesec i {
+  font-size: 1.7vmax;
+}
+main .hero .allreels .likesec i h4 {
+  font-size: 0.7vmax;
+}
+main .hero .allreels .likesec .music {
+  height: 1.7vmax;
+  width: 1.7vmax;
+  background-color: #e3e32b;
+  border-radius: 7px;
+  overflow: hidden;
+}
+main .hero .allreels .likesec .music img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+main .msgsec {
+  height: 3.3vmax;
+  width: 15vmax;
+  background-color: rgb(45, 45, 45);
+  position: relative;
+  top: 92%;
+  right: 1vmax;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1vmax;
+  gap: 1vmax;
+}
+main .msgsec i {
+  font-size: 1.2vmax;
+}
+main .msgsec h3 {
+  font-size: 1vmax;
+  font-weight: 500;
+}
+main .love {
+  color: red;
+}
+main .sound {
+  height: 2vmax;
+  width: 2vmax;
+  border-radius: 50%;
+  background-color: rgba(64, 64, 64, 0.5254901961);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  z-index: 30;
+  left: 85%;
+}
+main .sound i {
+  font-size: 1vmax;
+}
+main .sound:active {
+  scale: 0.96;
+}
